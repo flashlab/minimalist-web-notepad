@@ -1,0 +1,27 @@
+{
+  "kid": "test-key",
+  "jwks": {
+    "keys": [
+      {
+        "kty": "RSA",
+        "n": "nxOHHbIfSpJnDzvHU6nn9PNMOKEJwDqqODDhhTftHTyYhXO9qZzBei_ka-qk7vOvK1QUwW-Fni9jLXpQ6yyxo5w8mJSio0JgNnyL4re5q13YO9DiHboW0YGi1g6AVFS9RLAJayBWbqqJYcTZk6c7LL8lKFh9fc47e-oJq3DPDa_9An9PSBFrt_wXFa2MXZo020XbR2jd7dddffgPWp-rP7BqWYvKYLNTvgcs9Kq3b907Xl_wExYLYhWZUAju1uYaPH5GM-MVlnFZIKOR9O4ihS6NHMNesFa3P-mI2Q41xE_NyCMhktxf64mkWdAtCjp-KxJD0dNKhctK61jSzjMP4w",
+        "e": "AQAB",
+        "kid": "test-key",
+        "use": "sig",
+        "alg": "RS256"
+      }
+    ]
+  },
+  "privateJwk": {
+    "kty": "RSA",
+    "n": "nxOHHbIfSpJnDzvHU6nn9PNMOKEJwDqqODDhhTftHTyYhXO9qZzBei_ka-qk7vOvK1QUwW-Fni9jLXpQ6yyxo5w8mJSio0JgNnyL4re5q13YO9DiHboW0YGi1g6AVFS9RLAJayBWbqqJYcTZk6c7LL8lKFh9fc47e-oJq3DPDa_9An9PSBFrt_wXFa2MXZo020XbR2jd7dddffgPWp-rP7BqWYvKYLNTvgcs9Kq3b907Xl_wExYLYhWZUAju1uYaPH5GM-MVlnFZIKOR9O4ihS6NHMNesFa3P-mI2Q41xE_NyCMhktxf64mkWdAtCjp-KxJD0dNKhctK61jSzjMP4w",
+    "e": "AQAB",
+    "d": "DidHo03A2PqzrrhL4NbCK5omEvfJDVBq6rr2pcq3Dx3gGCeXHWs0D7IJKczjxdrqn_lIK3nHsq5WraovXu1IFN2GyrCW093I_7APJingnC2qWpAYPjrbYuKc4VzC8D3l5SGghOaIqioENS21ihyb-Dw9ixxsdfAOfNTy7U0JLxdwgwTyE4PEIXBtabF6YXQ0Dys6j5_xyG-A9KVTwqHIzkX1XLLaPewnEaHVVl2zEfKJrYNMz5K5cDK7eFY7Zxw05j8hutrmfYI5I97QwXCnS2jsbNYV4bIR6zWcU48JgSXvjkllaDaMSfTqpkUU8N0r03ybU87Cxt0j3pcNgs_5-Q",
+    "p": "0qXETxt3UX-hDoAjNXEAGVK9LusDX9_8UwfvuRqtqTdX3II5NLgoUt9Bo93u87EMj89IRJCy_xljSd4QB46OTbXvcUuMV4TjdZ2AN5X71UaX0gUR1I9X0btrxVPz52jpnH2pIFk7kUL-CuzAb6byPBvUhAb03PDE1F6ho4es9l0",
+    "q": "wVNQqaog223v30QPifFcntTpth0nTrWvbYAS8ZTUktK02tGP1RCIU1-4Ry5lTMhyeF2SDt41hRC2XS8TpufF3TBf2y-yqScUVgIFQHTsj-MKd5Rxt3JZv9YVjsjfmsjUqorAylG7p247lLheDdItUKaDTNXifEMmN4QzpWGXOz8",
+    "dp": "pq12HSZdjoZP2Vp5AaNtcZwvh_17yRRB4y1neW9rtHbPNfNw8o85kQGJPfGxTvBsQSrCQ0a_6-yZzOxCgMhDP6hTU7F01heXqAw9VT5_a24VWaCbUDcwRQtpJlXcq-Iu353rAma5JKL-w4Q8bNyL1hYrXWDnxh9Zj7VlbzE_Ih0",
+    "dq": "dUEYCl-yYARU2YCJQCwQ9hDC037pKVcO2IY2dynCqG593L3_08WcOZ0zwpCERkbJDvIJtVTW9ycExI3aCIBIxPgjG2jZnriiH-xHzSldlYOqBI8XTaFgh_bLyndRD6tBOVLAzbU28LzuDCyqdw2ECIeF2WNcY-vCUSewv1zqgbc",
+    "qi": "pAFQV32QGZodazGYk5OvBVnhCXdStkd6X1J-HvLnx5A0FDn68J133eaBofyK6MoNM6o2-XZguz89AMNrG7WKNDlaVzSOLu45UwQPaK3jd5wy-hSaceJiTkNzlJarBe2I4Z9YQHB_lwSLpMI_6qi8ITVBXTdvNSsknA2yXCDuENs",
+    "kid": "test-key"
+  }
+}

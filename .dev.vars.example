@@ -1,0 +1,10 @@
+# Copy to .dev.vars for local development. Never commit real secrets.
+NOTE_DATA_KEYS={"dev":"REPLACE_WITH_A_32_BYTE_BASE64URL_KEY"}
+NOTE_ACTIVE_KEY=dev
+ACCESS_TEAM_DOMAIN=https://<team>.cloudflareaccess.com
+ACCESS_AUD=<application-aud-tag>
+ACCESS_ALLOWED_EMAIL=you@example.com
+# Optional pinned JWKS (JSON string)
+# ACCESS_JWKS_JSON={"keys":[]}
+# Temporarily enable /api/_/import and /_/import during migration
+# ENABLE_IMPORT=1
